@@ -1,0 +1,6 @@
+{
+  "name": "Việt Booth 3D — Avatar & Check-in Việt Nam",
+  "description": "Game 3D Photobooth tạo nhân vật Chibi, dạo chơi 5 địa danh Việt Nam và chụp ảnh kỷ niệm Story 9:16, Photo Strip 4 ô, Lưới Recap 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
